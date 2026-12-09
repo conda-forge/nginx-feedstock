@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.31.10"
+  version: "1.31.11"
 
 package:
   name: nginx
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://nginx.org/download/nginx-${{ version }}.tar.gz
-  sha256: a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
+  sha256: 70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e
   patches:
     - if: osx and arm64
       then: test.patch
